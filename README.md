@@ -1,4 +1,4 @@
-## Link: https://nickbennings.github.io/Weather-Forecasting-Directions-Website/
+## Link: https://nicholasbennings.github.io/Weather-Forecasting-Directions-Website/
 
 ## Weather Forecasting & Directions Website
 
